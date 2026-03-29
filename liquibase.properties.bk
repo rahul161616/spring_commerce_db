@@ -1,0 +1,12 @@
+# Liquibase Configuration Template
+
+driver: org.postgresql.Driver
+url: jdbc:postgresql://<your-host>:5432/<your-database>
+username: <your-username>
+password: <your-password>
+changeLogFile: changelog.master.yaml
+log-level: ERROR
+
+liquibase.liquibaseSchemaName: public
+liquibase.hub.mode=off
+

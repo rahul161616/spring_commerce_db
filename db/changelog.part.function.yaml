@@ -1,0 +1,7 @@
+databaseChangeLog:
+  # Add function changelogs here
+  # Example:
+  # - include:
+  #     file: functions/example_function.sql
+  #     relativeToChangelogFile: true
+  #     validCheckSum: any

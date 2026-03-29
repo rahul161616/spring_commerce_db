@@ -1,0 +1,7 @@
+databaseChangeLog:
+  # Add seed data changelogs here
+  # Example:
+#   - include:
+#       file: seeds/user_profiles.sql
+#       relativeToChangelogFile: true
+#       validCheckSum: any
