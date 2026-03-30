@@ -9,6 +9,7 @@ CREATE TABLE IF NOT EXISTS products (
     short_description VARCHAR(500),
     description TEXT,
     price NUMERIC(15,2) NOT NULL,
+    compare_at NUMERIC(15,2),
     stock_quantity INTEGER NOT NULL DEFAULT 0,
     status VARCHAR(30) NOT NULL DEFAULT 'DRAFT',
     is_featured BOOLEAN NOT NULL DEFAULT FALSE,
