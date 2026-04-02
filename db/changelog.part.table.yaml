@@ -59,6 +59,14 @@ databaseChangeLog:
       file: tables/homepage_new_arrivals_rule.sql
       relativeToChangelogFile: true
       validCheckSum: any
+  - include:
+      file: tables/carts.sql
+      relativeToChangelogFile: true
+      validCheckSum: any
+  - include:
+      file: tables/cart_items.sql
+      relativeToChangelogFile: true
+      validCheckSum: any
 #  - include:
 #      file: tables/user_profiles.sql
 #      relativeToChangelogFile: true
