@@ -20,6 +20,18 @@ databaseChangeLog:
       relativeToChangelogFile: true
       validCheckSum: any
   - include:
+      file: tables/auth_constraints.sql
+      relativeToChangelogFile: true
+      validCheckSum: any
+  - include:
+      file: tables/auth_role_seeds.sql
+      relativeToChangelogFile: true
+      validCheckSum: any
+  - include:
+      file: tables/refresh_tokens.sql
+      relativeToChangelogFile: true
+      validCheckSum: any
+  - include:
       file: tables/categories.sql
       relativeToChangelogFile: true
       validCheckSum: any
@@ -65,6 +77,18 @@ databaseChangeLog:
       validCheckSum: any
   - include:
       file: tables/cart_items.sql
+      relativeToChangelogFile: true
+      validCheckSum: any
+  - include:
+      file: tables/orders.sql
+      relativeToChangelogFile: true
+      validCheckSum: any
+  - include:
+      file: tables/order_items.sql
+      relativeToChangelogFile: true
+      validCheckSum: any
+  - include:
+      file: tables/payment_submissions.sql
       relativeToChangelogFile: true
       validCheckSum: any
 #  - include:
